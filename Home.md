@@ -1,7 +1,7 @@
 # Intro
 This is a Moodle Plugin to access/use Digital Media e-Learning course content as a Moodle Activity rather than users accessing the "DM e-learning" website directly.
 
-This plugin is only useful for Moodle Managers that have been granted ELMO API access to "Digital Media e-Learning" courses with valid application settings. This includes an ELMO API URL, ELMO application name, ELMO public key, and a ELMO secret key.
+This plugin is only useful for Moodle Managers that have been granted ELMO API access to "Digital Media e-Learning" courses with valid application settings. This includes an ELMO API URL, ELMO application name, ELMO public key, and an ELMO secret key.
 
 This plugin connects to a Digital Media run website through a private ELMO API to display courses to users identically to what is seen on the original DM website.
 
